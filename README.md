@@ -49,15 +49,4 @@ MLOps-Cybersecurity-Project/
 - **Data Handling:** MongoDB, CSV, Pandas  
 - **Deployment:** Flask / FastAPI, Kubernetes, Cloud (AWS/Azure)  
 
----
 
-## 🚀 Future Enhancements  
-- Integration with **real-time streaming data** (Kafka).  
-- Advanced ML models for **intrusion detection** and **threat classification**.  
-- **Cloud-native deployment** with monitoring dashboards.  
-- **Alerting systems** for anomaly detection.  
-
----
-
-✍️ **Author**: *[Your Name]*  
-📅 **Last Updated**: *September 2025*  
